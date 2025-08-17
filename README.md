@@ -1,4 +1,5 @@
 # Catalysis Hub MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/QuentinCody/catalysishub-mcp-server)](https://archestra.ai/mcp-catalog/quentincody__catalysishub-mcp-server)
 
 A Model Context Protocol (MCP) server interface to Catalysis Hub's GraphQL API, enabling programmatic access to catalysis research data through flexible GraphQL queries.
 
